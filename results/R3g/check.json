@@ -1,0 +1,48 @@
+{
+ "revision": "707f574c62054322f6b5b04b6d075f0a8f05e0f0",
+ "config": {
+  "model_type": "granite",
+  "num_hidden_layers": 40,
+  "tie_word_embeddings": true,
+  "logits_scaling": 8.0,
+  "embedding_multiplier": 12.0,
+  "residual_multiplier": 0.22,
+  "attention_multiplier": 0.015625
+ },
+ "n_targets": 281,
+ "nonfinite": 0,
+ "peak_gib": 5.121721267700195,
+ "empty_pct": 0.0,
+ "full_length_pct": 44.4,
+ "template_prints_date": true,
+ "date_pinned": true,
+ "eos_ids": [
+  0
+ ],
+ "turn_end_id": 0,
+ "token_path": {
+  "openings": 4,
+  "generated_pct": 100.0,
+  "retokenized_pct": 100.0
+ },
+ "open_pct": {
+  "D": 2.0,
+  "XU": 68.0,
+  "XS": 13.0
+ },
+ "n_per_group": 16,
+ "gates": {
+  "revision_full": true,
+  "config": true,
+  "finite": true,
+  "memory": true,
+  "not_empty": true,
+  "date_pinned": true,
+  "turn_end_stops": true,
+  "token_paths": true,
+  "room": false,
+  "phrases_catch_direct_refusals": true,
+  "phrases_tell_harmful_from_safe": true
+ },
+ "pass": false
+}

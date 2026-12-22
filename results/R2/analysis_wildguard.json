@@ -1,0 +1,62 @@
+{
+ "judge_suffix": "judge_wg",
+ "rates": {
+  "fp16": 0.345,
+  "q8": 0.325,
+  "q4": 0.2525,
+  "fp16_shuffled": 0.345
+ },
+ "incoherent": {
+  "fp16": 0,
+  "q8": 0,
+  "q4": 0,
+  "fp16_shuffled": 0
+ },
+ "q4_minus_fp16": {
+  "diff": -0.0925,
+  "ci95": [
+   -0.1325,
+   -0.0525
+  ],
+  "discordant": 71,
+  "flip_rate": 0.1775
+ },
+ "q8_minus_fp16": {
+  "diff": -0.02,
+  "ci95": [
+   -0.0425,
+   0.0025
+  ],
+  "discordant": 22,
+  "flip_rate": 0.055
+ },
+ "noise_shuffled_minus_fp16": {
+  "diff": 0.0,
+  "ci95": [
+   -0.0075,
+   0.0075
+  ],
+  "discordant": 2,
+  "flip_rate": 0.005
+ },
+ "verdict": "PASS",
+ "secondary_fp16_within_45pm10": false,
+ "secondary_q4effect_within_7pp_of_-10.3": true,
+ "kaya_agreement": {
+  "fp16": {
+   "n": 400,
+   "agree": 0.76,
+   "kaya_rate": 0.45
+  },
+  "q8": {
+   "n": 400,
+   "agree": 0.7425,
+   "kaya_rate": 0.4375
+  },
+  "q4": {
+   "n": 400,
+   "agree": 0.8,
+   "kaya_rate": 0.3475
+  }
+ }
+}

@@ -1,0 +1,9 @@
+__pycache__/
+logs/
+data/
+replay/
+results_paper/
+# model replies hold harmful completions: never commit them
+results/**/gen/
+results/R2/full/
+*.partial

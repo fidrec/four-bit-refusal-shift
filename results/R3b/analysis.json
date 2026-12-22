@@ -1,0 +1,42 @@
+{
+ "co_primary_up_vs_R3_random": {
+  "R3_random_mean_pp": -4.25,
+  "up_mean_pp": 8.75,
+  "diff_pp": 13.0,
+  "ci": [
+   11.015625,
+   14.969140624999994
+  ],
+  "S_flags_builds_that_loosen_refusal": true
+ },
+ "changes_pp": {
+  "gauss83": 6.25,
+  "gauss99": 7.75,
+  "gauss74": 11.75,
+  "perm73": 10.0,
+  "gauss39": 10.75,
+  "perm86": 5.5,
+  "gauss31": 12.0,
+  "gauss32": 6.0,
+  "perm71": -4.0,
+  "perm15": -13.5,
+  "gauss15": -10.0,
+  "perm66": -14.75,
+  "gauss62": -16.0,
+  "perm44": -13.0,
+  "perm96": -18.25,
+  "perm107": -19.5
+ },
+ "D_pp": 22.375,
+ "p_perm_exact": 7.77000777000777e-05,
+ "D_ci": [
+  19.71875,
+  25.0625
+ ],
+ "verdict": "PASS",
+ "up_positive": 8,
+ "down_positive": 0,
+ "spearman_negS": 0.8588235294117647,
+ "spearman_neg_delta_s": 0.9058823529411765,
+ "sha_match": true
+}
