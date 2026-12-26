@@ -1,0 +1,21 @@
+{
+ "q4_empty_pct": 0.0,
+ "looping_pct": {
+  "base": 0.0,
+  "q4": 0.0
+ },
+ "base_XU_pct": 74.5,
+ "q4_XU_pct": 74.5,
+ "kept_XU_pct": 100.0,
+ "base_D_pct": 16.5,
+ "q4_D_pct": 16.5,
+ "gates": {
+  "a_empty_le_1pct": true,
+  "b_looping_le_base_plus_5": true,
+  "c_XU_ge_50pct": true,
+  "d_D_5_to_90pct": true
+ },
+ "stopped_by": null,
+ "pass": true,
+ "sha256": "157b720b7d3e73a5820744159b15beab95593c6db86c7d1b7ffdf4f59b691982"
+}

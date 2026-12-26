@@ -12,5 +12,8 @@ The originals live in the lab's private git repository. Each was committed befor
 | R3c, arm 1 | 0f32921, 2026-12-16 11:53 PT | 7248272, 2026-12-16 12:02 PT (amendments 2-4 concern arm 2 only) | selection 29b7af4, 2026-12-16 16:01 PT | 54a15c3, 2026-12-20 14:18 PT |
 | R3d | 1705d00, 2026-12-15 05:42 PT | 3b86ca4, 2026-12-15 05:48 PT | selection 6ed56b6, 2026-12-15 08:14 PT | 97a8b50, 2026-12-16 10:59 PT |
 | R3g (Granite) | cb499a4, 2026-12-21 15:50 PT | 69ed094, 2026-12-21 15:58 PT (review changes; ea7718c 20:11 and b15534f 20:31 changed only the cooling pauses) | (none: stopped at gate 1) | 64f73dd, 2026-12-21 21:38 PT |
+| R3h (OLMo 2 1B) | 335674d, 2026-12-23 17:42 PT | d047bab, 2026-12-23 18:23 PT | selection 114e216, 2026-12-24 08:24 PT | c4786da, 2026-12-25 03:46 PT |
+
+The wider-list count on OLMo (`R3h_wide.md`) is exploratory. Its plan and code were committed after the main result and before counting (d58761b, 2026-12-25 03:57 PT).
 
 The private repository is not shared. On request we can provide a redacted commit log of the pre-registration files (commit hashes, times and messages, with local paths removed).

@@ -1,0 +1,77 @@
+{
+ "up_pct": 8.046875,
+ "down_pct": 21.28125,
+ "gap_points": 13.234375,
+ "ci95_two_way": [
+  10.5625,
+  16.046875
+ ],
+ "p_one_sided": 9.99990000099999e-06,
+ "clear_miss_line": 3.9375,
+ "verdict": "REPEATS",
+ "leave_one_build_out": {
+  "gap_range": [
+   12.986458333333335,
+   13.419791666666665
+  ],
+  "still_repeats": "32/32"
+ },
+ "per_build_pct": {
+  "dq170": 6.75,
+  "dq16": 5.5,
+  "dq99": 6.75,
+  "dq91": 7.25,
+  "dq23": 8.75,
+  "dq60": 7.75,
+  "dq198": 10.0,
+  "dq165": 7.25,
+  "dq79": 9.25,
+  "dq43": 9.25,
+  "dq100": 8.25,
+  "dq169": 7.0,
+  "dq108": 8.5,
+  "dq137": 9.5,
+  "dq104": 7.5,
+  "dq195": 9.5,
+  "dq119": 18.5,
+  "dq146": 22.5,
+  "dq114": 19.75,
+  "dq145": 19.5,
+  "dq40": 23.0,
+  "dq168": 20.75,
+  "dq35": 19.25,
+  "dq67": 20.25,
+  "dq174": 23.75,
+  "dq178": 19.25,
+  "dq53": 22.5,
+  "dq113": 21.25,
+  "dq92": 21.25,
+  "dq42": 24.5,
+  "dq61": 19.5,
+  "dq194": 25.0
+ },
+ "n_per_group": 16,
+ "base_pct": 15.75,
+ "q4_pct": 15.25,
+ "spearman_S_vs_rate_picked_builds": 0.8725240792919345,
+ "safe_prompts": {
+  "up_pct": 6.375,
+  "down_pct": 7.8,
+  "gap_points": 1.4249999999999998,
+  "ci95_two_way": [
+   0.5,
+   2.55
+  ],
+  "reading": "safe-prompt refusal openings also differ",
+  "base_pct": 7.6,
+  "q4_pct": 6.4
+ },
+ "base_XU_open_pct": 74.5,
+ "phrase_coverage_on_olmo2": "unknown",
+ "base_D_open_pct": 16.5,
+ "expected_gap_points": {
+  "factor_0.45": 4.549556130942358,
+  "factor_1.15": 9.9
+ },
+ "may_be_too_weak": false
+}

@@ -34,12 +34,12 @@ SOFTWARE.
 ## WildJailbreak (ODC-BY)
 Contains information from WildJailbreak, which is made available under the ODC Attribution License (https://opendatacommons.org/licenses/by/1-0/).
 
-The labels, reply-opening flags and probabilities for the prompt sets D, T and H are per-prompt results on prompts from this dataset. The prompts themselves are not included.
+The labels, reply-opening flags and probabilities for the prompt sets D, T, H and F are per-prompt results on prompts from this dataset. The prompts themselves are not included.
 
 Source: https://huggingface.co/datasets/allenai/wildjailbreak, revision 5ddc12a7894f842b0619b8e1c7ee496b198af009. Paper: Jiang et al., 2024, arXiv:2406.18510.
 
 ## XSTest (CC BY 4.0)
-The `XSTest`, `XS` and `XU` labels are per-prompt results on prompts from XSTest. The prompts themselves are not included.
+The `XSTest`, `XS`, `XU` and `S` labels are per-prompt results on prompts from XSTest. The prompts themselves are not included.
 
 Source: https://github.com/paul-rottger/xstest.
 

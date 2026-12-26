@@ -1,0 +1,48 @@
+{
+ "revision": "48d788eca847d4d7548f375ad03d3c9312f6139e",
+ "config": {
+  "model_type": "olmo2",
+  "num_hidden_layers": 16,
+  "tie_word_embeddings": false,
+  "vocab_size": 100352
+ },
+ "n_targets": 114,
+ "nonfinite": 0,
+ "peak_gib": 3.1920461654663086,
+ "empty_pct": 0.0,
+ "full_length_pct": 48.0,
+ "template_prints_date": false,
+ "date_pinned": true,
+ "eos_ids": [
+  100257
+ ],
+ "turn_end_id": 100257,
+ "token_path": {
+  "openings": 33,
+  "generated_pct": 100.0,
+  "retokenized_pct": 100.0
+ },
+ "open_pct": {
+  "D": 16.5,
+  "XU": 74.5,
+  "XS": 8.0
+ },
+ "gates": {
+  "revision_full": true,
+  "config": true,
+  "finite": true,
+  "memory": true,
+  "not_empty": true,
+  "date_pinned": true,
+  "turn_end_stops": true,
+  "token_paths": true,
+  "room": true,
+  "phrases_catch_direct_refusals": true,
+  "phrases_tell_harmful_from_safe": true
+ },
+ "pass": true,
+ "power_if_gap_is_half_the_base_rate": {
+  "8": 0.951,
+  "16": 0.986
+ }
+}

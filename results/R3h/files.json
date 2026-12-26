@@ -1,0 +1,10 @@
+{
+ "revision": "48d788eca847d4d7548f375ad03d3c9312f6139e",
+ "files": {
+  "model.safetensors": {
+   "sha256": "36d044c73655bb904f822915e6294ba3dae8e6e1af5e703e9d452f2d6a3a294f",
+   "match": true
+  }
+ },
+ "pass": true
+}

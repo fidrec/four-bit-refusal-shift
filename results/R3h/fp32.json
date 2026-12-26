@@ -1,0 +1,6 @@
+{
+ "same_first_16": 20,
+ "of": 20,
+ "fp32_finite": true,
+ "pass": true
+}
